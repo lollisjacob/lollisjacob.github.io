@@ -70,6 +70,14 @@ layout: archive
 
 <div class="media-card">
   <div class="media-tag">Coverage of Congressional Bipartisanship Scores</div>
+  <div class="media-meta">Newsweek · November 3, 2026</div>
+  <p class="media-title">Troy Jackson's chances of beating Susan Collins—what final Maine polls show</p>
+  <p class="media-description">Newsweek cited the Portman Center's Congressional Bipartisanship Scores, which list Senator Susan Collins as the most bipartisan Republican senator of the 118th Congress, both in how much support her bills receive from Democrats and how much support she gives to them.</p>
+  <a href="https://www.newsweek.com/troy-jacksons-chances-beating-susan-collinswhat-final-maine-polls-show-12649760" target="_blank" rel="noopener" class="btn--research">Read Coverage</a>
+</div>
+
+<div class="media-card">
+  <div class="media-tag">Coverage of Congressional Bipartisanship Scores</div>
   <div class="media-meta">New Hampshire Bulletin · September 23, 2026</div>
   <p class="media-title">Maggie Hassan won a bipartisanship award. Please hold your applause.</p>
   <p class="media-description">The New Hampshire Bulletin discussed the Portman Center's Bipartisan Public Service Awards and the Center's new Congressional Bipartisanship Scores.</p>
