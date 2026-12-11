@@ -27,13 +27,27 @@ I study American political institutions, with a focus on representation, biparti
 
 I am also an applied quantitative methodologist. In my substantive research, I use causal inference, machine learning, AI-based classification, text-as-data, and large-scale data collection to develop new measures and empirical strategies. This work often produces datasets and research tools that can be reused by other scholars, including the [Congressional Bipartisanship Scores](https://portmancenter.uc.edu/bipartisanship/) and our R package, [biparty](https://congressional-bipartisanship-scores.github.io/).
 
-My work has been published in outlets such as *Legislative Studies Quarterly*, *Political Research Quarterly*, and *PS: Political Science & Politics*. I received my Ph.D. in Political Science from the University of Virginia in 2025. Before UVA, I earned a B.A. in Politics and International Affairs, with a minor in Poverty Studies, from Furman University.
+My work has been published in outlets such as *Legislative Studies Quarterly*, *Political Research Quarterly*, *Scientific Data*, and *PS: Political Science &amp; Politics*. I received my Ph.D. in Political Science from the University of Virginia in 2025. Before UVA, I earned a B.A. in Politics and International Affairs, with a minor in Poverty Studies, from Furman University.
 
 ---
        
 # Publications
 
 <div style="margin-left:2.5rem;" markdown="1">
+
+**Congressional Bipartisanship Scores by Member and Issue Area, 1983-2024** <br>
+Mackenzie R. Dobson and Jacob M. Lollis <br>
+*Scientific Data,* 2026.<br>
+<div style="margin:0.2rem 0 0.25rem 0;line-height:1.25;" markdown="1">
+[PDF](/files/Lollis-SD.pdf){: .btn--research} [DOI](){: .btn--research} [Data](https://doi.org/10.7910/DVN/92DVX1){: .btn--research} [R Package](https://congressional-bipartisanship-scores.github.io/){: .btn--research}
+</div>
+
+<details>
+  <summary><b>Abstract</b></summary>
+<i> Although bipartisanship is central to the study of legislative behavior and often necessary for policymaking success, scholars lack a centralized, publicly accessible, and consistently updated dataset measuring legislators’ propensity to offer and attract cross-party support over time and across issue areas. As a result, researchers often construct different measures of bipartisanship, making it harder for scholars to build on existing work and engage in cumulative conversations about whether bipartisanship is declining, who engages in it, and which issues facilitate cross-party collaboration. We introduce a dataset of Congressional Bipartisanship Scores (CBS) for all members of the U.S. House and Senate from 1983 to 2024. Built from more than 2.4 million cosponsorship decisions on 147,669 bills, the dataset provides two member-term measures: attracting original out-party cosponsors to one’s own bills and offering original cosponsorship to out-party-sponsored bills. The dataset includes aggregate and issue-specific scores across 34 policy areas for 2,056 legislators and 11,549 legislator-term observations. To facilitate broad reuse, we make the data publicly available through Harvard Dataverse and the R package, biparty. </i>
+</details>
+
+---
 
 **Learning in Committee? How Racial Diversity Shapes Speech, Evidence Use, and Substantive Representation in Congress**  <br>
 Jacob M. Lollis  <br>
@@ -154,22 +168,6 @@ Mackenzie R. Dobson and Jacob M. Lollis <br>
 </details>
 
 ---
-**Congressional Bipartisanship Scores by Member and Issue Area, 1983-2024** <br>
-Mackenzie R. Dobson and Jacob M. Lollis <br>
-<div style="margin:0.1rem 0 0.25rem 0.85rem;padding-left:0.7rem;border-left:2px solid #d7d7d0;color:#555;line-height:1.35;font-size:0.95em;" markdown="1">
-<span style="color:#777;font-weight:600;">Status:</span> Revise and Resubmit, *Nature-Scientific Data*<br>
-<span style="color:#777;font-weight:600;">Last Update:</span> June 2026<br>
-</div>
-<div style="margin:0.2rem 0 0.25rem 0;line-height:1.25;" markdown="1">
-[Paper](/files/Lollis-SD.pdf){: .btn--research} <span class="btn--research" style="display:inline-block;margin-left:0.5rem;background:#FFF3E6;border-color:#E8B56A;color:#9A5A00;cursor:default;">📜 Center for Effective Lawmaking Working Paper Series</span>
-</div>
-
-<details>
-  <summary><b>Abstract</b></summary>
-<i> Although bipartisanship is central to the study of legislative behavior and often necessary for policymaking success, scholars lack a centralized, publicly accessible, and consistently updated dataset measuring legislators’ propensity to offer and attract cross-party support over time and across issue areas. As a result, researchers often construct different measures of bipartisanship, making it harder for scholars to build on existing work and engage in cumulative conversations about whether bipartisanship is declining, who engages in it, and which issues facilitate cross-party collaboration. We introduce a dataset of Congressional Bipartisanship Scores (CBS) for all members of the U.S. House and Senate from 1983 to 2024. Built from more than 2.4 million cosponsorship decisions on 147,669 bills, the dataset provides two member-term measures: attracting original out-party cosponsors to one’s own bills and offering original cosponsorship to out-party-sponsored bills. The dataset includes aggregate and issue-specific scores across 34 policy areas for 2,056 legislators and 11,549 legislator-term observations. To facilitate broad reuse, we make the data publicly available through Harvard Dataverse and the R package, biparty. </i>
-</details>
-
----
 
 
 **The Concentration of Legislative Effectiveness:
@@ -236,7 +234,7 @@ Jacob M. Lollis and Mackenzie R. Dobson  <br>
     </div>
 
     <div style="display:flex;gap:0.35rem;flex-wrap:wrap;align-items:center;">
-      <a href="/files/Lollis-SD.pdf" target="_blank" class="btn--research">Working Paper</a>
+      <a href="https://doi.org/10.1038/XXXX" target="_blank" class="btn--research">Publication</a>
       <a href="https://congressional-bipartisanship-scores.github.io" target="_blank" class="btn--research">R Documentation</a>
     </div>
   </div>
