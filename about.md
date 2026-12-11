@@ -27,7 +27,7 @@ I study American political institutions, with a focus on representation, biparti
 
 I am also an applied quantitative methodologist. In my substantive research, I use causal inference, machine learning, AI-based classification, text-as-data, and large-scale data collection to develop new measures and empirical strategies. This work often produces datasets and research tools that can be reused by other scholars, including the [Congressional Bipartisanship Scores](https://portmancenter.uc.edu/bipartisanship/) and our R package, [biparty](https://congressional-bipartisanship-scores.github.io/).
 
-My work has been published or is forthcoming in outlets such as *Legislative Studies Quarterly*, *Political Research Quarterly*, *Nature: Scientific Data*, and *PS: Political Science &amp; Politics*. I received my Ph.D. in Political Science from the University of Virginia in 2025. Before UVA, I earned a B.A. in Politics and International Affairs, with a minor in Poverty Studies, from Furman University.
+My work has been published or is forthcoming in outlets such as *Legislative Studies Quarterly*, *Nature: Scientific Data*, *Political Research Quarterly*, and *PS: Political Science &amp; Politics*. I received my Ph.D. in Political Science from the University of Virginia in 2025. Before UVA, I earned a B.A. in Politics and International Affairs, with a minor in Poverty Studies, from Furman University.
 
 ---
        
